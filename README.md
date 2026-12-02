@@ -1,7 +1,3 @@
-## Hi there 👋
-
-<!--
-
 # Hi, I'm Princess Bea Roman! 👋
 
 ### 💻 BS Information Technology Student | Aspiring IT Professional
