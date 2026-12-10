@@ -1,80 +1,131 @@
-<div align="center">
+&#x20;\<div align="center">
 
-# 🌿 Hi, I'm Princess Bea Roman! 👋
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:101C18,50:164B36,100:218653&height=190&section=header&text=PRINCESS%20BEA%20ROMAN&fontSize=36&fontColor=FFFFFF&fontAlignY=40&desc=IT%20STUDENT%20%7C%20ASPIRING%20SOFTWARE%20DEVELOPER&descSize=13&descAlignY=62](https://capsule-render.vercel.app/api?type=rect\&color=0:101C18,50:164B36,100:218653\&height=190\&section=header\&text=PRINCESS%20BEA%20ROMAN\&fontSize=36\&fontColor=FFFFFF\&fontAlignY=40\&desc=IT%20STUDENT%20%7C%20ASPIRING%20SOFTWARE%20DEVELOPER\&descSize=13\&descAlignY=62)" width="100%" alt="Profile banner"/>
 
-### 💻 BS Information Technology Student • 🗄️ Database & Cloud Enthusiast • 🌱 Aspiring IT Professional
+### Building skills. Creating solutions. Growing through technology.
 
-[![Status](https://img.shields.io/badge/Status-Building%20%26%20Learning-2ea44f?style=for-the-badge)](#about-me)
-[![Focus](https://img.shields.io/badge/Focus-Databases%20%26%20Code-1f6feb?style=for-the-badge&color=22863a)](#skill-sets)
-[![School](https://img.shields.io/badge/University-New%20Era%20University-137333?style=for-the-badge)](#education)
 
-> *"Turning ideas into solutions through code and technology."*
+\
 
-</div>
+
+\</div>
 
 ---
 
-## 🍃 About Me
+## `01` — About Me
 
-I am **Princess Bea Roman**, an Information Technology student with a passion for coding, structured data, and database management. I enjoy breaking down complex problems into clean, practical solutions and growing my technical toolkit one project at a time.
+Hello! I'm **Princess Bea Roman**, an Information Technology student passionate about technology, programming, and software development.
 
----
+I enjoy exploring how applications work, working with databases, and turning ideas into functional projects. I'm continuously improving my technical skills through academic activities, hands-on practice, and personal projects.
 
-## 🎓 Education
-
-| Program | Institution | Timeline |
-| :--- | :--- | :--- |
-| **Bachelor of Science in Information Technology (BSIT)** | New Era University | `2021 – Present` |
-
----
-
-## 🛠️ Skill Sets
-
-<table>
-  <tr>
-    <th align="left">💻 Languages</th>
-    <th align="left">🗄️ Databases</th>
-    <th align="left">🧰 Tools &amp; Web</th>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/Java-2e7d32?style=flat-square&logoColor=white" alt="Java" /><br/>
-      <img src="https://img.shields.io/badge/JavaScript-388e3c?style=flat-square&logoColor=white" alt="JavaScript" />
-    </td>
-    <td>
-      <img src="https://img.shields.io/badge/IBM%20DB2%20Cloud-1b5e20?style=flat-square&logoColor=white" alt="IBM DB2 Cloud" /><br/>
-      <img src="https://img.shields.io/badge/Relational%20SQL-2e7d32?style=flat-square&logoColor=white" alt="Relational SQL" />
-    </td>
-    <td>
-      <img src="https://img.shields.io/badge/HTML5-2e7d32?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /><br/>
-      <img src="https://img.shields.io/badge/Eclipse-388e3c?style=flat-square&logoColor=white" alt="Eclipse" /><br/>
-      <img src="https://img.shields.io/badge/Lucidchart-43a047?style=flat-square&logoColor=white" alt="Lucidchart" /><br/>
-      <img src="https://img.shields.io/badge/Jaspersoft%20Studio-1b5e20?style=flat-square&logoColor=white" alt="Jaspersoft Studio" />
-    </td>
-  </tr>
-</table>
+- 🎓 Bachelor of Science in Information Technology
+- 💻 Interested in software and web development
+- 🗄️ Exploring database management and cloud technologies
+- 🔧 Learning through hands-on projects and collaboration
+- 🚀 Working towards becoming a skilled IT professional
 
 ---
 
-## 📜 Certifications
+## `02` — Technical Skills
 
-<details open>
-  <summary><strong>🏅 View Verified &amp; Completed Credentials</strong></summary>
-  <br/>
+**Programming Languages**
 
-  - 🟢 **Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate**
-  - 🟢 **Oracle Cloud Data Management 2023 Certified Foundations Associate**
-  - 🟢 **SQL and Relational Databases 101**
+\<p>
+\<img src="[https://img.shields.io/badge/Java-164B36?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-164B36?style=flat-square\&logo=openjdk\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/JavaScript-218653?style=flat-square&logo=javascript&logoColor=white](https://img.shields.io/badge/JavaScript-218653?style=flat-square\&logo=javascript\&logoColor=white)"/>
+\</p>
 
-</details>
+**Web Development**
+
+\<p> \<img src="[https://img.shields.io/badge/HTML5-164B36?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-164B36?style=flat-square\&logo=html5\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Next.js-218653?style=flat-square&logo=nextdotjs&logoColor=white](https://img.shields.io/badge/Next.js-218653?style=flat-square\&logo=nextdotjs\&logoColor=white)"/> \</p>
+
+**Database & Cloud Technologies**
+
+\<p>
+\<img src="[https://img.shields.io/badge/SQL-164B36?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-164B36?style=flat-square\&logo=postgresql\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/IBM%20DB2-218653?style=flat-square&logo=ibm&logoColor=white](https://img.shields.io/badge/IBM%20DB2-218653?style=flat-square\&logo=ibm\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Supabase-56CB8B?style=flat-square&logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-56CB8B?style=flat-square\&logo=supabase\&logoColor=white)"/>
+\</p>
+
+**Tools & Platforms**
+
+\<p>
+\<img src="[https://img.shields.io/badge/Git-164B36?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-164B36?style=flat-square\&logo=git\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/GitHub-218653?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-218653?style=flat-square\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/VS%20Code-164B36?style=flat-square&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-164B36?style=flat-square\&logo=visualstudiocode\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Eclipse-218653?style=flat-square&logo=eclipseide&logoColor=white](https://img.shields.io/badge/Eclipse-218653?style=flat-square\&logo=eclipseide\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Lucidchart-164B36?style=flat-square](https://img.shields.io/badge/Lucidchart-164B36?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Jaspersoft-218653?style=flat-square](https://img.shields.io/badge/Jaspersoft-218653?style=flat-square)"/>
+\</p>
 
 ---
 
-## 📫 Connect With Me
+## `03` — Featured Projects
 
-<div align="center">
+Projects where I apply what I learn and develop my technical experience.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Princess%20Bea%20Roman-1b5e20?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/princess-bea-roman-1a8a27309/)
-[![Email](https://img.shields.io/badge/Email-princesabea07%40gmail.com-2e7d32?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princesabea07@gmail.com)
+| Project                | Description                                                     | Technologies      |
+| :--------------------- | :-------------------------------------------------------------- | :---------------- |
+| Clinic Squad           | Team-based clinic management application                        | Next.js, Supabase |
+| Programming Activities | Academic programming exercises and problem-solving              | Java              |
+| Database Activities    | Database design, SQL queries, and relational database exercises | SQL, IBM DB2      |
 
-</div>
+---
+
+## `04` — Education
+
+**New Era University**
+
+Bachelor of Science in Information Technology
+
+`2021 – Present`
+
+---
+
+## `05` — Certifications
+
+\<details> \<summary>\<b>View completed certifications and credentials\</b>\</summary>
+
+\<br/>
+
+- Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate
+- Oracle Cloud Data Management 2023 Certified Foundations Associate
+- SQL and Relational Databases 101
+
+\</details>
+
+---
+
+## `06` — Current Goals
+
+- [ ] Improve programming and problem-solving skills.
+- [ ] Develop more functional web applications.
+- [ ] Strengthen database and cloud computing knowledge.
+- [ ] Explore software development tools and technologies.
+- [ ] Build a stronger portfolio through hands-on projects.
+
+---
+
+## `07` — Let's Connect
+
+I'm always open to learning opportunities, collaborations, and connecting with people in the tech community.
+
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/princess-bea-roman-1a8a27309/](https://www.linkedin.com/in/princess-bea-roman-1a8a27309/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-164B36?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-164B36?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+
+\<a href="mailto\:princesabea07\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact%20Me-218653?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-218653?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
+
+\<br/>\<br/>
+
+**Thanks for visiting my GitHub profile!**
+
+\<sub>Designed with purpose. Built through learning. Powered by curiosity.\</sub>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:218653,50:164B36,100:101C18&height=90&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:218653,50:164B36,100:101C18\&height=90\&section=footer)" width="100%" alt="Footer banner"/>
+
+\</div>
